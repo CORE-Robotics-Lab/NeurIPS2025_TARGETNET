@@ -1,0 +1,320 @@
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 6.4805, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -7.7966, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.3158, p-value = 0.00127376
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7010, p-value = 0.09937015
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.7327, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.4448, p-value = 0.00060662
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.4297, p-value = 0.15602831
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8301, p-value = 0.41283556
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 31.1759, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.6734, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.6625, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.2480, p-value = 0.03234661
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.5055, p-value = 0.00048118
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.5687, p-value = 0.00000004
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9967, p-value = 0.00349369
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0722, p-value = 0.04698073
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 13.7821, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4996, p-value = 0.00000005
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8618, p-value = 0.00513980
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6012, p-value = 0.11990862
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.8166, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.2554, p-value = 0.20979087
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2767, p-value = 0.02503454
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5857, p-value = 0.12321852
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.0757, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -2.1621, p-value = 0.03096312
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2527, p-value = 0.02648997
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4611, p-value = 0.15388355
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3713, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9210, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3362, p-value = 0.00003007
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5129, p-value = 0.01629569
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.5587, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -16.9591, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.8638, p-value = 0.00000003
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.9978, p-value = 0.00433915
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -15.9655, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.1031, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.3267, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.0853, p-value = 0.00031573
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -34.8816, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5676, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9086, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6261, p-value = 0.00000445
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8034, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.2538, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.7331, p-value = 0.00636618
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.4723, p-value = 0.14272416
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8517, p-value = 0.39792805
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 6.4805, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -7.7966, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.3158, p-value = 0.00127376
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7010, p-value = 0.09937015
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.7327, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.4448, p-value = 0.00060662
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.4297, p-value = 0.15602831
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8301, p-value = 0.41283556
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 31.1759, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.6734, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.6625, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.2480, p-value = 0.03234661
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.5055, p-value = 0.00048118
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.5687, p-value = 0.00000004
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9967, p-value = 0.00349369
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0722, p-value = 0.04698073
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 13.7821, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4996, p-value = 0.00000005
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8618, p-value = 0.00513980
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6012, p-value = 0.11990862
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.8166, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.2554, p-value = 0.20979087
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2767, p-value = 0.02503454
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5857, p-value = 0.12321852
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.0757, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -2.1621, p-value = 0.03096312
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2527, p-value = 0.02648997
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4611, p-value = 0.15388355
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3713, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9210, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3362, p-value = 0.00003007
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5129, p-value = 0.01629569
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.5587, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -16.9591, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.8638, p-value = 0.00000003
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.9978, p-value = 0.00433915
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -15.9655, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.1031, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.3267, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.0853, p-value = 0.00031573
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -34.8816, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5676, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9086, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6261, p-value = 0.00000445
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8034, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.2538, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.7331, p-value = 0.00636618
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.4723, p-value = 0.14272416
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8517, p-value = 0.39792805
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 6.4805, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -7.7966, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.3158, p-value = 0.00127376
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7010, p-value = 0.09937015
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.7327, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.4448, p-value = 0.00060662
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.4297, p-value = 0.15602831
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8301, p-value = 0.41283556
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 31.1759, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.6734, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.6625, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.2480, p-value = 0.03234661
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.5055, p-value = 0.00048118
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.5687, p-value = 0.00000004
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9967, p-value = 0.00349369
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0722, p-value = 0.04698073
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 13.7821, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4996, p-value = 0.00000005
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8618, p-value = 0.00513980
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6012, p-value = 0.11990862
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.8166, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.2554, p-value = 0.20979087
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2767, p-value = 0.02503454
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5857, p-value = 0.12321852
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.0757, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -2.1621, p-value = 0.03096312
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2527, p-value = 0.02648997
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4611, p-value = 0.15388355
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3713, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9210, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3362, p-value = 0.00003007
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5129, p-value = 0.01629569
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.5587, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -16.9591, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.8638, p-value = 0.00000003
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.9978, p-value = 0.00433915
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -15.9655, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.1031, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.3267, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.0853, p-value = 0.00031573
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -34.8816, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5676, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9086, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6261, p-value = 0.00000445
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8034, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.2538, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.7331, p-value = 0.00636618
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.4723, p-value = 0.14272416
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8517, p-value = 0.39792805
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 6.4805, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -7.7966, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.3158, p-value = 0.00127376
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7010, p-value = 0.09937015
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.7327, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.4448, p-value = 0.00060662
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.4297, p-value = 0.15602831
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8301, p-value = 0.41283556
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 31.1759, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.6734, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.6625, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.2480, p-value = 0.03234661
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.5055, p-value = 0.00048118
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.5687, p-value = 0.00000004
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9967, p-value = 0.00349369
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0722, p-value = 0.04698073
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 13.7821, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4996, p-value = 0.00000005
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8618, p-value = 0.00513980
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6012, p-value = 0.11990862
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.8166, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.2554, p-value = 0.20979087
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2767, p-value = 0.02503454
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5857, p-value = 0.12321852
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.0757, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -2.1621, p-value = 0.03096312
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2527, p-value = 0.02648997
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4611, p-value = 0.15388355
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3713, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9210, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3362, p-value = 0.00003007
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5129, p-value = 0.01629569
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.5587, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -16.9591, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.8638, p-value = 0.00000003
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.9978, p-value = 0.00433915
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -15.9655, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.1031, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.3267, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.0853, p-value = 0.00031573
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -34.8816, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5676, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9086, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6261, p-value = 0.00000445
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8034, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.2538, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.7331, p-value = 0.00636618
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.4723, p-value = 0.14272416
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8517, p-value = 0.39792805
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 6.4805, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -7.7966, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.3158, p-value = 0.00127376
+T-Test for makespan_optimality_rate - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7010, p-value = 0.09937015
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.7327, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.4448, p-value = 0.00060662
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.4297, p-value = 0.15602831
+T-Test for makespan_optimality_rate - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8301, p-value = 0.41283556
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 31.1759, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.6734, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.6625, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.2480, p-value = 0.03234661
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.5055, p-value = 0.00048118
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.5687, p-value = 0.00000004
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9967, p-value = 0.00349369
+T-Test for makespan_optimality_rate - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0722, p-value = 0.04698073
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 13.7821, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4996, p-value = 0.00000005
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8618, p-value = 0.00513980
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6012, p-value = 0.11990862
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.8166, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.2554, p-value = 0.20979087
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2767, p-value = 0.02503454
+T-Test for makespan_optimality_rate - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5857, p-value = 0.12321852
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.0757, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -2.1621, p-value = 0.03096312
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2527, p-value = 0.02648997
+T-Test for makespan_optimality_rate - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4611, p-value = 0.15388355
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3713, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9210, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3362, p-value = 0.00003007
+T-Test for makespan_optimality_rate - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5129, p-value = 0.01629569
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.5587, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -16.9591, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.8638, p-value = 0.00000003
+T-Test for makespan_optimality_rate - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.9978, p-value = 0.00433915
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -15.9655, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.1031, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.3267, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.0853, p-value = 0.00031573
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -34.8816, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5676, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9086, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6261, p-value = 0.00000445
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -35.8034, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.2538, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.7331, p-value = 0.00636618
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.4723, p-value = 0.14272416
+T-Test for makespan_optimality_rate - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8517, p-value = 0.39792805
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -35.8506, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.8408, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6271, p-value = 0.00000444

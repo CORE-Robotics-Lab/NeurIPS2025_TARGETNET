@@ -1,0 +1,23 @@
+name: targetnet
+channels:
+  - https://conda.anaconda.org/gurobi
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  # - torchaudio
+  - pytorch
+  - torchvision
+  - scipy
+  - psutil
+  - pandas
+  - tqdm
+  - matplotlib
+  - pytorch-lightning
+  - gymnasium
+  - ipykernel
+  - traitlets
+  - gurobi
+  - jupyter
+  - pygraphviz
+prefix: /Users/core/anaconda3/envs/targetnet

@@ -1,0 +1,480 @@
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1970, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0744, p-value = 0.00218211
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7938, p-value = 0.00000001
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8182, p-value = 0.41348521
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0548, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3723, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4902, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7926, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5720, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7706, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.0964, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6173, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0276, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4243, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6264, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7513, p-value = 0.45268236
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5365, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8439, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7924, p-value = 0.07344308
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6059, p-value = 0.00033093
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1252, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1275, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9476, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4863, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2290, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9273, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0041, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2077, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2200, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3972, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9028, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7977, p-value = 0.07260814
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2979, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8546, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3840, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.2999, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9425, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1146, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5449, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8037, p-value = 0.00014974
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8986, p-value = 0.00010214
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4083, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4481, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6142, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2872, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7021, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3279, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3167, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2882, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5539, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3442, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0653, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7967, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8283, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8223, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5075, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5188, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8039, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3032, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8169, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2946, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2552, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6316, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5026, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9545, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2463, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9355, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6274, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1970, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0744, p-value = 0.00218211
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7938, p-value = 0.00000001
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8182, p-value = 0.41348521
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0548, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3723, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4902, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7926, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5720, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7706, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.0964, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6173, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0276, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4243, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6264, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7513, p-value = 0.45268236
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5365, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8439, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7924, p-value = 0.07344308
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6059, p-value = 0.00033093
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1252, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1275, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9476, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4863, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2290, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9273, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0041, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2077, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2200, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3972, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9028, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7977, p-value = 0.07260814
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2979, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8546, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3840, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.2999, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9425, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1146, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5449, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8037, p-value = 0.00014974
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8986, p-value = 0.00010214
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4083, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4481, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6142, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2872, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7021, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3279, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3167, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2882, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5539, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3442, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0653, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7967, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8283, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8223, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5075, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5188, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8039, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3032, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8169, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2946, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2552, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6316, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5026, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9545, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2463, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9355, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6274, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1970, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0744, p-value = 0.00218211
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7938, p-value = 0.00000001
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8182, p-value = 0.41348521
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0548, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3723, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4902, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7926, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5720, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7706, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.0964, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6173, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0276, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4243, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6264, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7513, p-value = 0.45268236
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5365, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8439, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7924, p-value = 0.07344308
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6059, p-value = 0.00033093
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1252, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1275, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9476, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4863, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2290, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9273, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0041, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2077, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2200, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3972, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9028, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7977, p-value = 0.07260814
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2979, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8546, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3840, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.2999, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9425, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1146, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5449, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8037, p-value = 0.00014974
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8986, p-value = 0.00010214
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4083, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4481, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6142, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2872, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7021, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3279, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3167, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2882, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5539, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3442, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0653, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7967, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8283, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8223, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5075, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5188, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8039, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3032, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8169, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2946, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2552, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6316, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5026, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9545, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2463, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9355, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6274, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1970, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0744, p-value = 0.00218211
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7938, p-value = 0.00000001
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8182, p-value = 0.41348521
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0548, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3723, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4902, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7926, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5720, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7706, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.0964, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6173, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0276, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4243, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6264, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7513, p-value = 0.45268236
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5365, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8439, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7924, p-value = 0.07344308
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6059, p-value = 0.00033093
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1252, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1275, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9476, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4863, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2290, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9273, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0041, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2077, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2200, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3972, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9028, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7977, p-value = 0.07260814
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2979, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8546, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3840, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.2999, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9425, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1146, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5449, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8037, p-value = 0.00014974
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8986, p-value = 0.00010214
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4083, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4481, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6142, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2872, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7021, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3279, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3167, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2882, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5539, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3442, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0653, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7967, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8283, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8223, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5075, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5188, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8039, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3032, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8169, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2946, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2552, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6316, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5026, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9545, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2463, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9355, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6274, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1970, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0744, p-value = 0.00218211
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7938, p-value = 0.00000001
+T-Test for makespan - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8182, p-value = 0.41348521
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0548, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3723, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7752, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4902, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7926, p-value = 0.00000000
+T-Test for makespan - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5720, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7706, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.0964, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6173, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0276, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4243, p-value = 0.00000000
+T-Test for makespan - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6264, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7513, p-value = 0.45268236
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5365, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8439, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7924, p-value = 0.07344308
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6059, p-value = 0.00033093
+T-Test for makespan - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1252, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1275, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9476, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4863, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2290, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9273, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0041, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2077, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2200, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3972, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9028, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7977, p-value = 0.07260814
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2979, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8546, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3840, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.2999, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9425, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1146, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5449, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8037, p-value = 0.00014974
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8986, p-value = 0.00010214
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4083, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4481, p-value = 0.00000000
+T-Test for makespan - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6142, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2872, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7021, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3279, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3167, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2882, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5539, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3442, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9773, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0653, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7967, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0808, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8283, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8223, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5075, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5188, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8039, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3032, p-value = 0.00000000
+T-Test for makespan - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8169, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2946, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2552, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6316, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5026, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9545, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2463, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9355, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6274, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2893, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1114, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5086, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2436, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6037, p-value = 0.00000000
+T-Test for makespan - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5435, p-value = 0.00000000

@@ -1,0 +1,480 @@
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1982, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7838, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0725, p-value = 0.00219566
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7955, p-value = 0.00000001
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8180, p-value = 0.41361749
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0525, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3712, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4959, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7961, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5760, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7756, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.1019, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0284, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4294, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6368, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7521, p-value = 0.45221836
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5375, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8427, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7909, p-value = 0.07369544
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6071, p-value = 0.00032948
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1253, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9523, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3749, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4885, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2304, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9300, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0065, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2194, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3964, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7983, p-value = 0.07250226
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2977, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8614, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3820, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.3007, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9482, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1147, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5483, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8041, p-value = 0.00014948
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8985, p-value = 0.00010214
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4478, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6133, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2880, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7024, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3273, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3180, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2884, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5558, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3453, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9785, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0665, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7971, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0842, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8365, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8237, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5104, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8051, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3048, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2965, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2570, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6326, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5018, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9543, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2460, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9339, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6270, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1982, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7838, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0725, p-value = 0.00219566
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7955, p-value = 0.00000001
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8180, p-value = 0.41361749
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0525, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3712, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4959, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7961, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5760, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7756, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.1019, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0284, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4294, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6368, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7521, p-value = 0.45221836
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5375, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8427, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7909, p-value = 0.07369544
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6071, p-value = 0.00032948
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1253, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9523, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3749, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4885, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2304, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9300, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0065, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2194, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3964, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7983, p-value = 0.07250226
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2977, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8614, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3820, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.3007, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9482, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1147, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5483, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8041, p-value = 0.00014948
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8985, p-value = 0.00010214
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4478, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6133, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2880, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7024, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3273, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3180, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2884, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5558, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3453, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9785, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0665, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7971, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0842, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8365, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8237, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5104, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8051, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3048, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2965, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2570, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6326, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5018, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9543, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2460, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9339, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6270, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1982, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7838, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0725, p-value = 0.00219566
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7955, p-value = 0.00000001
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8180, p-value = 0.41361749
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0525, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3712, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4959, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7961, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5760, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7756, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.1019, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0284, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4294, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6368, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7521, p-value = 0.45221836
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5375, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8427, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7909, p-value = 0.07369544
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6071, p-value = 0.00032948
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1253, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9523, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3749, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4885, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2304, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9300, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0065, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2194, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3964, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7983, p-value = 0.07250226
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2977, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8614, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3820, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.3007, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9482, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1147, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5483, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8041, p-value = 0.00014948
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8985, p-value = 0.00010214
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4478, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6133, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2880, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7024, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3273, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3180, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2884, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5558, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3453, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9785, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0665, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7971, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0842, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8365, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8237, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5104, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8051, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3048, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2965, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2570, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6326, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5018, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9543, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2460, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9339, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6270, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1982, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7838, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0725, p-value = 0.00219566
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7955, p-value = 0.00000001
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8180, p-value = 0.41361749
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0525, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3712, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4959, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7961, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5760, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7756, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.1019, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0284, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4294, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6368, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7521, p-value = 0.45221836
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5375, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8427, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7909, p-value = 0.07369544
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6071, p-value = 0.00032948
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1253, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9523, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3749, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4885, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2304, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9300, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0065, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2194, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3964, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7983, p-value = 0.07250226
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2977, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8614, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3820, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.3007, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9482, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1147, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5483, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8041, p-value = 0.00014948
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8985, p-value = 0.00010214
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4478, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6133, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2880, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7024, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3273, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3180, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2884, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5558, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3453, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9785, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0665, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7971, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0842, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8365, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8237, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5104, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8051, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3048, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2965, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2570, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6326, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5018, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9543, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2460, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9339, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6270, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.1982, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.7838, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.0725, p-value = 0.00219566
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 5.7955, p-value = 0.00000001
+T-Test for makespan_optimality_rate - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 0.8180, p-value = 0.41361749
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.0525, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.3712, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 12.7736, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.4959, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 12.7961, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.5760, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.7756, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 31.1019, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.6196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 33.0284, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.4294, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.6368, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 0.7521, p-value = 0.45221836
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.5375, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.8427, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 1.7909, p-value = 0.07369544
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.6071, p-value = 0.00032948
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.1253, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.1269, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 14.9523, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.3749, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.4885, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.2304, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 7.9300, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.0065, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2194, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.3964, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 12.9111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.7983, p-value = 0.07250226
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.2977, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8614, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3820, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.3007, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 18.9482, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.1147, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.5483, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8041, p-value = 0.00014948
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -3.8985, p-value = 0.00010214
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.4111, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4478, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6133, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.2880, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.7024, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.3273, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.3180, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.2884, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -29.5558, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -16.3453, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -15.9785, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.0665, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -20.7971, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -16.0842, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -30.8365, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -32.8237, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -37.5104, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -37.5196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -33.8051, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -36.3048, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -45.8196, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2965, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2570, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -35.6326, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.5018, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -7.9543, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.2460, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.3948, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -5.9339, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -11.6270, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.2911, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.1155, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -38.5087, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -34.2454, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -35.6047, p-value = 0.00000000
+T-Test for makespan_optimality_rate - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -54.5493, p-value = 0.00000000

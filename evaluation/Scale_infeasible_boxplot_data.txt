@@ -1,0 +1,320 @@
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 7.0375, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -8.2485, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.4329, p-value = 0.00087210
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7250, p-value = 0.09480822
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.9491, p-value = 0.00000000
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.9726, p-value = 0.00007872
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.5386, p-value = 0.12716646
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8692, p-value = 0.39153334
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 30.9326, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.5862, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.4719, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.1985, p-value = 0.03582734
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.8162, p-value = 0.00014603
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4641, p-value = 0.00000007
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9431, p-value = 0.00410513
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0723, p-value = 0.04709350
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 14.0542, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.3683, p-value = 0.00000011
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8495, p-value = 0.00533489
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6001, p-value = 0.12006407
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.9793, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.0376, p-value = 0.29983421
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2407, p-value = 0.02740761
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5885, p-value = 0.12286267
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.1725, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.8634, p-value = 0.06284754
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2209, p-value = 0.02866428
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4732, p-value = 0.15091336
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3525, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9995, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3702, p-value = 0.00002632
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5355, p-value = 0.01541217
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.8550, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -17.2195, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.9340, p-value = 0.00000002
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -3.0393, p-value = 0.00386745
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -17.5442, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.3780, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.4115, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.1428, p-value = 0.00027035
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -35.3635, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5291, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9255, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6818, p-value = 0.00000381
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0445, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.7784, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.8158, p-value = 0.00494604
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.5036, p-value = 0.13447925
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8684, p-value = 0.38880428
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 7.0375, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -8.2485, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.4329, p-value = 0.00087210
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7250, p-value = 0.09480822
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.9491, p-value = 0.00000000
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.9726, p-value = 0.00007872
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.5386, p-value = 0.12716646
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8692, p-value = 0.39153334
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 30.9326, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.5862, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.4719, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.1985, p-value = 0.03582734
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.8162, p-value = 0.00014603
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4641, p-value = 0.00000007
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9431, p-value = 0.00410513
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0723, p-value = 0.04709350
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 14.0542, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.3683, p-value = 0.00000011
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8495, p-value = 0.00533489
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6001, p-value = 0.12006407
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.9793, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.0376, p-value = 0.29983421
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2407, p-value = 0.02740761
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5885, p-value = 0.12286267
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.1725, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.8634, p-value = 0.06284754
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2209, p-value = 0.02866428
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4732, p-value = 0.15091336
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3525, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9995, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3702, p-value = 0.00002632
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5355, p-value = 0.01541217
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.8550, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -17.2195, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.9340, p-value = 0.00000002
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -3.0393, p-value = 0.00386745
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -17.5442, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.3780, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.4115, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.1428, p-value = 0.00027035
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -35.3635, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5291, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9255, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6818, p-value = 0.00000381
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0445, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.7784, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.8158, p-value = 0.00494604
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.5036, p-value = 0.13447925
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8684, p-value = 0.38880428
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 7.0375, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -8.2485, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.4329, p-value = 0.00087210
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7250, p-value = 0.09480822
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.9491, p-value = 0.00000000
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.9726, p-value = 0.00007872
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.5386, p-value = 0.12716646
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8692, p-value = 0.39153334
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 30.9326, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.5862, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.4719, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.1985, p-value = 0.03582734
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.8162, p-value = 0.00014603
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4641, p-value = 0.00000007
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9431, p-value = 0.00410513
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0723, p-value = 0.04709350
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 14.0542, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.3683, p-value = 0.00000011
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8495, p-value = 0.00533489
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6001, p-value = 0.12006407
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.9793, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.0376, p-value = 0.29983421
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2407, p-value = 0.02740761
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5885, p-value = 0.12286267
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.1725, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.8634, p-value = 0.06284754
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2209, p-value = 0.02866428
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4732, p-value = 0.15091336
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3525, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9995, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3702, p-value = 0.00002632
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5355, p-value = 0.01541217
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.8550, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -17.2195, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.9340, p-value = 0.00000002
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -3.0393, p-value = 0.00386745
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -17.5442, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.3780, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.4115, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.1428, p-value = 0.00027035
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -35.3635, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5291, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9255, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6818, p-value = 0.00000381
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0445, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.7784, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.8158, p-value = 0.00494604
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.5036, p-value = 0.13447925
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8684, p-value = 0.38880428
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 7.0375, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -8.2485, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.4329, p-value = 0.00087210
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7250, p-value = 0.09480822
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.9491, p-value = 0.00000000
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.9726, p-value = 0.00007872
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.5386, p-value = 0.12716646
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8692, p-value = 0.39153334
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 30.9326, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.5862, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.4719, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.1985, p-value = 0.03582734
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.8162, p-value = 0.00014603
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4641, p-value = 0.00000007
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9431, p-value = 0.00410513
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0723, p-value = 0.04709350
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 14.0542, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.3683, p-value = 0.00000011
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8495, p-value = 0.00533489
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6001, p-value = 0.12006407
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.9793, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.0376, p-value = 0.29983421
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2407, p-value = 0.02740761
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5885, p-value = 0.12286267
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.1725, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.8634, p-value = 0.06284754
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2209, p-value = 0.02866428
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4732, p-value = 0.15091336
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3525, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9995, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3702, p-value = 0.00002632
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5355, p-value = 0.01541217
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.8550, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -17.2195, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.9340, p-value = 0.00000002
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -3.0393, p-value = 0.00386745
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -17.5442, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.3780, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.4115, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.1428, p-value = 0.00027035
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -35.3635, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5291, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9255, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6818, p-value = 0.00000381
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0445, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.7784, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.8158, p-value = 0.00494604
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.5036, p-value = 0.13447925
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8684, p-value = 0.38880428
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Small: t-statistic = 7.0375, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Medium: t-statistic = -8.2485, p-value = 0.00000000
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale Large: t-statistic = -3.4329, p-value = 0.00087210
+T-Test for infeasible - Scale between EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -1.7250, p-value = 0.09480822
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Small: t-statistic = 13.9491, p-value = 0.00000000
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Medium: t-statistic = -3.9726, p-value = 0.00007872
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale Large: t-statistic = -1.5386, p-value = 0.12716646
+T-Test for infeasible - Scale between CA-EDF and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8692, p-value = 0.39153334
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Small: t-statistic = 30.9326, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Medium: t-statistic = 34.5862, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale Large: t-statistic = 12.4719, p-value = 0.00000000
+T-Test for infeasible - Scale between MILP Solver and TARGETNET (Ours) at scale XLarge: t-statistic = -2.1985, p-value = 0.03582734
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Small: t-statistic = 3.8162, p-value = 0.00014603
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.4641, p-value = 0.00000007
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.9431, p-value = 0.00410513
+T-Test for infeasible - Scale between Gen-Random 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -2.0723, p-value = 0.04709350
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Small: t-statistic = 14.0542, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Medium: t-statistic = -5.3683, p-value = 0.00000011
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale Large: t-statistic = -2.8495, p-value = 0.00533489
+T-Test for infeasible - Scale between Gen-EDF 1 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.6001, p-value = 0.12006407
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Small: t-statistic = 12.9793, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.0376, p-value = 0.29983421
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2407, p-value = 0.02740761
+T-Test for infeasible - Scale between Gen-Random 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.5885, p-value = 0.12286267
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Small: t-statistic = 20.1725, p-value = 0.00000000
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Medium: t-statistic = -1.8634, p-value = 0.06284754
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale Large: t-statistic = -2.2209, p-value = 0.02866428
+T-Test for infeasible - Scale between Gen-EDF 3 and TARGETNET (Ours) at scale XLarge: t-statistic = -1.4732, p-value = 0.15091336
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -6.3525, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -9.9995, p-value = 0.00000000
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -4.3702, p-value = 0.00002632
+T-Test for infeasible - Scale between HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -2.5355, p-value = 0.01541217
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Small: t-statistic = -16.8550, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Medium: t-statistic = -17.2195, p-value = 0.00000000
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale Large: t-statistic = -5.9340, p-value = 0.00000002
+T-Test for infeasible - Scale between Res-HetGAT and TARGETNET (Ours) at scale XLarge: t-statistic = -3.0393, p-value = 0.00386745
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -17.5442, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -18.3780, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -7.4115, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -4.1428, p-value = 0.00027035
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Small: t-statistic = -35.3635, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Medium: t-statistic = -24.5291, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale Large: t-statistic = -9.9255, p-value = 0.00000000
+T-Test for infeasible - Scale between Seq-TARGETNET and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6818, p-value = 0.00000381
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Small: t-statistic = -37.0445, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\ER and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Small: t-statistic = -7.7784, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Medium: t-statistic = -2.8158, p-value = 0.00494604
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale Large: t-statistic = -1.5036, p-value = 0.13447925
+T-Test for infeasible - Scale between TARGETNET\E and TARGETNET (Ours) at scale XLarge: t-statistic = -0.8684, p-value = 0.38880428
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Small: t-statistic = -37.0902, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Medium: t-statistic = -24.9925, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale Large: t-statistic = -10.0960, p-value = 0.00000000
+T-Test for infeasible - Scale between TARGETNET\R and TARGETNET (Ours) at scale XLarge: t-statistic = -5.6959, p-value = 0.00000367

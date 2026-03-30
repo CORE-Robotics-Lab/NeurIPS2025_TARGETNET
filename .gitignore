@@ -1,0 +1,8 @@
+**__pycache
+*DS_Store
+**.pyc
+*.tar
+./data/**.json
+!./data/**config.json
+./reproducability_results
+**.tar

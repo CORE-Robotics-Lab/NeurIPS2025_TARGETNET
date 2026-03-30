@@ -1,0 +1,480 @@
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.7017, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 8.2770, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.7546, p-value = 0.00018632
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 6.2788, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 1.1136, p-value = 0.26580766
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.3710, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.6512, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.7598, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 13.0483, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.6822, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.5077, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 30.8309, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.4600, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 32.7171, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.1608, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.5836, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 1.1264, p-value = 0.26035715
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.8237, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.9987, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 2.2525, p-value = 0.02456085
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.9619, p-value = 0.00008122
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.0803, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.4613, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.1973, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.5031, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.9657, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.5278, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 8.1357, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.2399, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2852, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2726, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.6837, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 13.0284, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.8067, p-value = 0.07118932
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.3968, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8789, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3540, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.5258, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 19.0543, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.2161, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.3906, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8922, p-value = 0.00010483
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -4.1004, p-value = 0.00004403
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.2215, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4372, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6185, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.5542, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -16.0199, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.6860, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.5342, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.6386, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -30.3304, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.0338, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -17.2036, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -11.1264, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -22.0250, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -17.4825, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -33.8318, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.3587, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.0819, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -38.3172, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -34.1501, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -37.6655, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -46.7681, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4273, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3291, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -37.0155, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.9870, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -8.4853, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.7909, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.8854, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -6.4014, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -12.2935, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.7017, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 8.2770, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.7546, p-value = 0.00018632
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 6.2788, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 1.1136, p-value = 0.26580766
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.3710, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.6512, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.7598, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 13.0483, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.6822, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.5077, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 30.8309, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.4600, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 32.7171, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.1608, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.5836, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 1.1264, p-value = 0.26035715
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.8237, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.9987, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 2.2525, p-value = 0.02456085
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.9619, p-value = 0.00008122
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.0803, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.4613, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.1973, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.5031, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.9657, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.5278, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 8.1357, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.2399, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2852, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2726, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.6837, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 13.0284, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.8067, p-value = 0.07118932
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.3968, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8789, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3540, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.5258, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 19.0543, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.2161, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.3906, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8922, p-value = 0.00010483
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -4.1004, p-value = 0.00004403
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.2215, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4372, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6185, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.5542, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -16.0199, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.6860, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.5342, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.6386, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -30.3304, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.0338, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -17.2036, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -11.1264, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -22.0250, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -17.4825, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -33.8318, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.3587, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.0819, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -38.3172, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -34.1501, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -37.6655, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -46.7681, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4273, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3291, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -37.0155, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.9870, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -8.4853, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.7909, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.8854, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -6.4014, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -12.2935, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.7017, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 8.2770, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.7546, p-value = 0.00018632
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 6.2788, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 1.1136, p-value = 0.26580766
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.3710, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.6512, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.7598, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 13.0483, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.6822, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.5077, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 30.8309, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.4600, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 32.7171, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.1608, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.5836, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 1.1264, p-value = 0.26035715
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.8237, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.9987, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 2.2525, p-value = 0.02456085
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.9619, p-value = 0.00008122
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.0803, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.4613, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.1973, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.5031, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.9657, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.5278, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 8.1357, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.2399, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2852, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2726, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.6837, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 13.0284, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.8067, p-value = 0.07118932
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.3968, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8789, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3540, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.5258, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 19.0543, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.2161, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.3906, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8922, p-value = 0.00010483
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -4.1004, p-value = 0.00004403
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.2215, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4372, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6185, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.5542, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -16.0199, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.6860, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.5342, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.6386, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -30.3304, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.0338, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -17.2036, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -11.1264, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -22.0250, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -17.4825, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -33.8318, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.3587, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.0819, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -38.3172, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -34.1501, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -37.6655, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -46.7681, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4273, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3291, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -37.0155, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.9870, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -8.4853, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.7909, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.8854, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -6.4014, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -12.2935, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.7017, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 8.2770, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.7546, p-value = 0.00018632
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 6.2788, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 1.1136, p-value = 0.26580766
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.3710, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.6512, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.7598, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 13.0483, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.6822, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.5077, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 30.8309, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.4600, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 32.7171, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.1608, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.5836, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 1.1264, p-value = 0.26035715
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.8237, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.9987, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 2.2525, p-value = 0.02456085
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.9619, p-value = 0.00008122
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.0803, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.4613, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.1973, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.5031, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.9657, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.5278, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 8.1357, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.2399, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2852, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2726, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.6837, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 13.0284, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.8067, p-value = 0.07118932
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.3968, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8789, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3540, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.5258, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 19.0543, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.2161, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.3906, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8922, p-value = 0.00010483
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -4.1004, p-value = 0.00004403
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.2215, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4372, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6185, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.5542, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -16.0199, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.6860, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.5342, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.6386, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -30.3304, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.0338, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -17.2036, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -11.1264, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -22.0250, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -17.4825, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -33.8318, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.3587, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.0819, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -38.3172, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -34.1501, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -37.6655, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -46.7681, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4273, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3291, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -37.0155, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.9870, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -8.4853, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.7909, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.8854, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -6.4014, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -12.2935, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 6.7017, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 8.2770, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 3.7546, p-value = 0.00018632
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Slow: t-statistic = 6.2788, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between EDF and TARGETNET (Ours) at scale Fast: t-statistic = 1.1136, p-value = 0.26580766
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 13.3710, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.6512, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 0%: t-statistic = 13.0576, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale W 50%: t-statistic = 15.7598, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Slow: t-statistic = 13.0483, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between CA-EDF and TARGETNET (Ours) at scale Fast: t-statistic = 8.6822, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 30.5077, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 30.8309, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 0%: t-statistic = 27.4600, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale W 50%: t-statistic = 32.7171, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Slow: t-statistic = 31.1608, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between MILP Solver and TARGETNET (Ours) at scale Fast: t-statistic = 32.5836, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 1.1264, p-value = 0.26035715
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 7.8237, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 6.9987, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 2.2525, p-value = 0.02456085
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Slow: t-statistic = 3.9619, p-value = 0.00008122
+T-Test for infeasible - Sensitivity between Gen-Random 1 and TARGETNET (Ours) at scale Fast: t-statistic = -7.0803, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 12.4613, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 15.1973, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 0%: t-statistic = 17.5031, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.9657, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Slow: t-statistic = 12.5278, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 1 and TARGETNET (Ours) at scale Fast: t-statistic = 8.1357, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 9.2399, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 18.2852, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 15.2726, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 10.6837, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Slow: t-statistic = 13.0284, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-Random 3 and TARGETNET (Ours) at scale Fast: t-statistic = 1.8067, p-value = 0.07118932
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = 18.3968, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = 21.8789, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 0%: t-statistic = 22.3540, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale W 50%: t-statistic = 17.5258, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Slow: t-statistic = 19.0543, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Gen-EDF 3 and TARGETNET (Ours) at scale Fast: t-statistic = 16.2161, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -9.3906, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -3.8922, p-value = 0.00010483
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -4.1004, p-value = 0.00004403
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -9.2215, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -7.4372, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -17.6185, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.5542, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -16.0199, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 0%: t-statistic = -20.6860, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale W 50%: t-statistic = -15.5342, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Slow: t-statistic = -16.6386, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Res-HetGAT and TARGETNET (Ours) at scale Fast: t-statistic = -30.3304, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -18.0338, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -17.2036, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -11.1264, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -22.0250, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -17.4825, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -33.8318, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -33.3587, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -38.0819, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 0%: t-statistic = -38.3172, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale W 50%: t-statistic = -34.1501, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Slow: t-statistic = -37.6655, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between Seq-TARGETNET and TARGETNET (Ours) at scale Fast: t-statistic = -46.7681, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4273, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3291, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Slow: t-statistic = -37.0155, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\ER and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -6.9870, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -8.4853, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 0%: t-statistic = -9.7909, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale W 50%: t-statistic = -6.8854, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Slow: t-statistic = -6.4014, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\E and TARGETNET (Ours) at scale Fast: t-statistic = -12.2935, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 0%S - 5%F: t-statistic = -34.4222, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale 5%S - 10%F: t-statistic = -39.4279, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 0%: t-statistic = -40.0640, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale W 50%: t-statistic = -35.3178, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Slow: t-statistic = -36.9884, p-value = 0.00000000
+T-Test for infeasible - Sensitivity between TARGETNET\R and TARGETNET (Ours) at scale Fast: t-statistic = -57.7217, p-value = 0.00000000
